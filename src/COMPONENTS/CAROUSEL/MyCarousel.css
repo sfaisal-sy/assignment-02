@@ -1,0 +1,16 @@
+/* Force carousel slide height */
+.ant-carousel,
+.ant-carousel .slick-slider,
+.ant-carousel .slick-list,
+.ant-carousel .slick-track,
+.ant-carousel .slick-slide > div {
+  height: 50%;
+}
+
+/* Image styling */
+.carousel-img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  display: block;
+}

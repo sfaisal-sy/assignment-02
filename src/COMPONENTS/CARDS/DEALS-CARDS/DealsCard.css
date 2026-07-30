@@ -1,0 +1,14 @@
+.dealsdiv {
+    padding: 2em;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.dealscard {
+    background-color: rgb(86, 92, 90);
+    color: antiquewhite;
+    
+}

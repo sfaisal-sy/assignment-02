@@ -1,0 +1,19 @@
+.carddiv {
+    margin-top: 20px;
+    padding: 2em;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2em;
+    
+}
+.heading{
+    margin-top: 20px;
+    color: antiquewhite;
+}
+
+.categorycard {
+    background-color: rgb(86, 92, 90);
+
+}
