@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/assignment-02/static/css/main.62a66807.css",
+    "main.js": "/assignment-02/static/js/main.7e969056.js",
+    "static/js/453.ec3362b6.chunk.js": "/assignment-02/static/js/453.ec3362b6.chunk.js",
+    "static/media/img-3.webp": "/assignment-02/static/media/img-3.7fe58423ed3c5466a996.webp",
+    "static/media/bbq.webp": "/assignment-02/static/media/bbq.20cfc18a561b9519cdee.webp",
+    "static/media/vip.webp": "/assignment-02/static/media/vip.f65992f36bad543c3aa2.webp",
+    "static/media/chinese.webp": "/assignment-02/static/media/chinese.7aa48942c82ca614bb9c.webp",
+    "static/media/superior.webp": "/assignment-02/static/media/superior.00aaf03de4c17b6633da.webp",
+    "static/media/deluxe.webp": "/assignment-02/static/media/deluxe.af271306d3e569c73be1.webp",
+    "static/media/burger.webp": "/assignment-02/static/media/burger.b30a15c0d80f573e767e.webp",
+    "static/media/sandwhich.webp": "/assignment-02/static/media/sandwhich.57f901a31ef2583392b3.webp",
+    "static/media/img-2.webp": "/assignment-02/static/media/img-2.ae6258e6d9654208394c.webp",
+    "static/media/img-1.webp": "/assignment-02/static/media/img-1.4ed9080290ed20ed7176.webp",
+    "static/media/soup.webp": "/assignment-02/static/media/soup.fda8c137810c2e25ff3e.webp",
+    "static/media/logo.svg": "/assignment-02/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/assignment-02/index.html",
+    "main.62a66807.css.map": "/assignment-02/static/css/main.62a66807.css.map",
+    "main.7e969056.js.map": "/assignment-02/static/js/main.7e969056.js.map",
+    "453.ec3362b6.chunk.js.map": "/assignment-02/static/js/453.ec3362b6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.62a66807.css",
+    "static/js/main.7e969056.js"
+  ]
+}
